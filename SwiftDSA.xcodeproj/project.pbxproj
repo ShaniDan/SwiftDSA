@@ -27,6 +27,9 @@
 		2570F42330BE08AD007465A1 /* SwiftDSA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftDSA.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2570F43230BE08AF007465A1 /* SwiftDSATests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftDSATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2570F43C30BE08AF007465A1 /* SwiftDSAUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftDSAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000000000000B1 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		AA00000000000000000000B2 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		AA00000000000000000000B3 /* check.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = check.sh; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -43,6 +46,26 @@
 		2570F43F30BE08AF007465A1 /* SwiftDSAUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SwiftDSAUITests;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A1 /* Lessons */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Lessons;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A2 /* Checks */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Checks;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A3 /* Solutions */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Solutions;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A4 /* Support */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Support;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +92,13 @@
 		2570F41A30BE08AC007465A1 = {
 			isa = PBXGroup;
 			children = (
+				AA00000000000000000000B2 /* README.md */,
+				AA00000000000000000000A1 /* Lessons */,
+				AA00000000000000000000A2 /* Checks */,
+				AA00000000000000000000A3 /* Solutions */,
+				AA00000000000000000000A4 /* Support */,
+				AA00000000000000000000B1 /* Package.swift */,
+				AA00000000000000000000B3 /* check.sh */,
 				2570F42530BE08AD007465A1 /* SwiftDSA */,
 				2570F43530BE08AF007465A1 /* SwiftDSATests */,
 				2570F43F30BE08AF007465A1 /* SwiftDSAUITests */,
